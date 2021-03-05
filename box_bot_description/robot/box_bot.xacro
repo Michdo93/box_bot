@@ -8,10 +8,8 @@
   <xacro:include filename="$(find box_bot_description)/robot/caster_wheels.xacro" />  
   <xacro:include filename="$(find box_bot_description)/robot/box_bot_body.xacro" />
   <xacro:include filename="$(find box_bot_description)/robot/box_bot.gazebo" />
+  <xacro:include filename="$(find box_bot_description)/robot/sensors.xacro" />
 
-  <!--
-  <xacro:include filename="$(find box_bot_description)/robot/box_bot_propeller.xacro" />
-  -->
   
   <xacro:box_bot_body parent_name="${base_name}"/>
 
@@ -26,5 +24,21 @@
   <xacro:caster_wheel parent="chassis" caster_wheel_name="front" origin_xyz="${(base_box_x / 2.0) - wheel_increment} 0 ${-1.0* base_box_x / 2.0}" radius="${wheel_increment}" legth="${dummy_length}"/>
   <xacro:caster_wheel parent="chassis" caster_wheel_name="back" origin_xyz="${(-1.0 *base_box_x / 2.0) + wheel_increment} 0 ${-1.0* base_box_x / 2.0}" radius="${wheel_increment}" legth="${dummy_length}"/>
   
+
+  <xacro:camera sensor_name="cam1" parent_name="chassis" origin_xyz="${(base_box_x/2.0) - (camera_box_x/2.0)} 0.0 ${(base_box_z/2.0) + (camera_box_z/2.0)}" camera_YAW="0.0"/>  
+  <xacro:camera sensor_name="cam3" parent_name="chassis" origin_xyz="${-1.0*((base_box_x/2.0) - (camera_box_x/2.0))} 0.0 ${(base_box_z/2.0) + (camera_box_z/2.0)}" camera_YAW="3.14"/>
+  <xacro:camera sensor_name="cam2" parent_name="chassis" origin_xyz="0.0 ${(base_box_y/2.0) - (camera_box_y/2.0)} ${(base_box_z/2.0) + (camera_box_z/2.0)}" camera_YAW="1.57"/>
+  <xacro:camera sensor_name="cam4" parent_name="chassis" origin_xyz="0.0 ${(-1.0 *base_box_y/2.0) + (camera_box_y/2.0)} ${(base_box_z/2.0) + (camera_box_z/2.0)}" camera_YAW="-1.57"/>
+
+
+
+  <xacro:laser_scan sensor_name="scan1" parent_name="chassis" origin_xyz="${(base_box_x/2.0) - (camera_box_x/2.0)} 0.0 ${(base_box_z/2.0) + (camera_box_z)}" sensor_YAW="0.0"/>
+  <xacro:laser_scan sensor_name="scan2" parent_name="chassis" origin_xyz="${(-1.0 *base_box_x/2.0) + (camera_box_x/2.0)} 0.0 ${(base_box_z/2.0) + (camera_box_z)}" sensor_YAW="3.14"/>
+
+
+  <!-- RGBD sensor -->
+  <xacro:sensor_orbbec_astra prefix="depth_sensor1" parent="chassis">
+      <origin xyz="${(base_box_x/2.0) - (camera_box_x/2.0)} 0.0 ${(base_box_z/2.0) + (camera_box_z)}" rpy="0 0 0"/>
+  </xacro:sensor_orbbec_astra> 
 
 </robot>
