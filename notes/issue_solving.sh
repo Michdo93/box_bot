@@ -34,4 +34,4 @@ sudo ldconfig
 
 # Remove the buidl and devel of the catkin_ws and catiin_make again
 
-rosrun stitch_images stitch_images  _left:=/cam1/image_raw _right:=/cam2/image_raw
+rosrun stitch_images stitch_images  _left:=/cam1_left/image_raw _right:=/cam1_right/image_raw
