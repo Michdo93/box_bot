@@ -34,8 +34,8 @@
       <legacyMode>false</legacyMode>
       <alwaysOn>true</alwaysOn>
       <updateRate>20</updateRate>
-      <leftJoint>joint_left_wheel</leftJoint>
-      <rightJoint>joint_right_wheel</rightJoint>
+      <leftJoint>joint_right_wheel</leftJoint>
+      <rightJoint>joint_left_wheel</rightJoint>
       <wheelSeparation>${base_box_x}</wheelSeparation>
       <wheelDiameter>${wheel_radius}</wheelDiameter>
       <torque>0.1</torque>
