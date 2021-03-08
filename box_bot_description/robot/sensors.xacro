@@ -105,7 +105,7 @@
                 <samples>30</samples>
                 <resolution>1</resolution>
                 <min_angle>0.0</min_angle>
-                <max_angle>3.14</max_angle>
+                <max_angle>2.0</max_angle>
 			</horizontal>
 			</scan>
 			<range>

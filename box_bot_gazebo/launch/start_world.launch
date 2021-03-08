@@ -7,7 +7,7 @@
 	<arg name="headless" default="false"/>
 	<arg name="verbose" default="true"/>
     <arg name="debug" default="false"/>
-    <arg name="world" default="$(find box_bot_gazebo)/worlds/box_bot_empty.world"/>
+    <arg name="world" default="$(find box_bot_gazebo)/worlds/colision_avoidance.world"/>
 
 
 	<include file="$(find gazebo_ros)/launch/empty_world.launch">

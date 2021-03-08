@@ -33,7 +33,8 @@
 
 
   <xacro:laser_scan sensor_name="scan1" parent_name="chassis" origin_xyz="${(base_box_x/2.0) - (camera_box_x/2.0)} 0.0 ${(base_box_z/2.0) + (camera_box_z)}" sensor_YAW="0.0"/>
-  <xacro:laser_scan sensor_name="scan2" parent_name="chassis" origin_xyz="${(-1.0 *base_box_x/2.0) + (camera_box_x/2.0)} 0.0 ${(base_box_z/2.0) + (camera_box_z)}" sensor_YAW="3.14"/>
+  <xacro:laser_scan sensor_name="scan2" parent_name="chassis" origin_xyz="${(-1.0 *base_box_x/2.0) + (camera_box_x/2.0)} ${(base_box_y/2.0) - (camera_box_y/2.0)} ${(base_box_z/2.0) + (camera_box_z)}" sensor_YAW="2.0944"/>
+  <xacro:laser_scan sensor_name="scan3" parent_name="chassis" origin_xyz="${(-1.0 *base_box_x/2.0) + (camera_box_x/2.0)} ${(-1.0 *base_box_y/2.0) + (camera_box_y/2.0)} ${(base_box_z/2.0) + (camera_box_z)}" sensor_YAW="-2.0944"/>
 
 
   <!-- RGBD sensor -->
