@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+
+	<include file="$(find aws_robomaker_bookstore_world)/launch/view_bookstore.launch"/>
+	<include file="$(find box_bot_gazebo)/launch/robot_spawn.launch"/>
+	
+
+</launch>

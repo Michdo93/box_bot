@@ -21,10 +21,15 @@
 
         <visual name="visual_${parent_name}">
           <geometry>
-            <box size="${base_box_x} ${base_box_y} ${base_box_z}"/>
+            <!-- <box size="${base_box_x} ${base_box_y} ${base_box_z}"/> -->
+            <mesh filename="package://box_bot_description/meshes/chassis.dae"  scale="1 1 1"/>
           </geometry>
         </visual>
       </link>
+
+      <!-- <gazebo reference="chassis">
+        <material>Gazebo/Blue</material>
+      </gazebo> -->
 
     </xacro:macro >
 
