@@ -26,7 +26,7 @@
   <xacro:caster_wheel parent="chassis" caster_wheel_name="front" origin_xyz="${(base_box_x / 2.0) - wheel_increment} 0 ${-1.0* base_box_x / 2.0}" radius="${wheel_increment}" legth="${dummy_length}"/>
   <xacro:caster_wheel parent="chassis" caster_wheel_name="back" origin_xyz="${(-1.0 *base_box_x / 2.0) + wheel_increment} 0 ${-1.0* base_box_x / 2.0}" radius="${wheel_increment}" legth="${dummy_length}"/>
   
-  <xacro:camera sensor_name="camera" parent_name="chassis" origin_xyz="${(base_box_x/2.0) - (camera_box_x/2.0)} 0.0 ${(base_box_z/2.0) + (camera_box_z/2.0)}" camera_YAW="0.0"/>  
+  <xacro:camera_rgb sensor_name="camera" parent_name="chassis" origin_xyz="${(base_box_x/2.0) - (camera_box_x/2.0)} 0.0 ${(base_box_z/2.0) + (camera_box_z/2.0)}" camera_YAW="0.0"/>  
 
   <!-- <xacro:camera sensor_name="cam1_left" parent_name="chassis" origin_xyz="${(base_box_x/2.0) - (camera_box_x/2.0)} ${(base_box_y/2.0) - (camera_box_y/2.0)} ${(base_box_z/2.0) + (camera_box_z/2.0)}" camera_YAW="0.3"/>  
   <xacro:camera sensor_name="cam1_right" parent_name="chassis" origin_xyz="${(base_box_x/2.0) - (camera_box_x/2.0)} ${(-1.0 *base_box_y/2.0) + (camera_box_y/2.0)} ${(base_box_z/2.0) + (camera_box_z/2.0)}" camera_YAW="-0.3"/>   -->

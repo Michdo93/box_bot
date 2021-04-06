@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
 
-  <xacro:macro name="camera" params="parent_name sensor_name origin_xyz camera_YAW">
+  <xacro:macro name="camera_rgb" params="parent_name sensor_name origin_xyz camera_YAW">
 
     <link name='${sensor_name}_camera_link'>
 		<visual>
