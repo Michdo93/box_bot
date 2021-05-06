@@ -52,6 +52,13 @@
       <direction>0 0 -1</direction>
     </light>
 
+    <gui fullscreen='0'>
+    <camera name='user_camera'>
+      <pose>2.4378 0.720558 0.373513 -0 0.315642 -1.07584</pose>
+      <view_controller>orbit</view_controller>
+      <projection_type>perspective</projection_type>
+    </camera>
+  </gui>
 
   </world>
 </sdf>
