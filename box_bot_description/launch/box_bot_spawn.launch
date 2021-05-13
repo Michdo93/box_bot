@@ -31,6 +31,9 @@
 							back_pitch_joint_position_controller
 							front_yaw_joint_position_controller
 							back_yaw_joint_position_controller
+							gripper_base_joint_position_controller
+							gripper_l_joint_position_controller
+							gripper_r_joint_position_controller
 							--shutdown-timeout 3">
 	</node>
 	

@@ -253,7 +253,7 @@
     </joint>
     <link name="${prefix}_link">
       <visual>       	
-        <origin xyz="0 0 0" rpy="0 0 0"/>  
+        <origin xyz="0 0 ${camera_box_z}" rpy="0 0 0"/>  
         <geometry>			              
           <box size="${camera_box_x} ${camera_box_y} ${camera_box_z}"/>
         </geometry>

@@ -43,4 +43,15 @@
 
     <xacro:property name="M_PI" value="3.1415926535897931" />
 
+    <!-- Gripper -->
+    <xacro:property name="gripper_base_mass" value="0.01"/>
+    <xacro:property name="gripper_base_x" value="0.02"/>
+    <xacro:property name="gripper_base_y" value="${base_box_y}"/>
+    <xacro:property name="gripper_base_z" value="0.02"/>
+
+    <xacro:property name="gripper_finguer_mass" value="0.01"/>
+    <xacro:property name="gripper_finguer_x" value="0.05"/>
+    <xacro:property name="gripper_finguer_y" value="0.01"/>
+    <xacro:property name="gripper_finguer_z" value="0.01"/>
+
 </robot>

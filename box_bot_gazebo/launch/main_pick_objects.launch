@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+
+	<include file="$(find box_bot_gazebo)/launch/start_world.launch">
+		<arg name="world" value="$(find box_bot_gazebo)/worlds/pick_objects.world"/>
+	</include>
+	<include file="$(find box_bot_gazebo)/launch/robot_spawn.launch">
+		<arg name="x" default="0.0"/>
+		<arg name="y" default="0.0"/>
+		<arg name="z" default="0.2"/>
+		<arg name="roll" default="0"/>
+		<arg name="pitch" default="0"/>
+		<arg name="yaw" default="0.0" />
+	</include>
+	
+
+</launch>

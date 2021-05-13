@@ -35,3 +35,20 @@ box_bot:
     type: effort_controllers/JointPositionController
     joint: back_yaw_joint
     pid: {p: 0.0, i: 0.0, d: 0.0}
+
+  # Gripper Controll
+  gripper_base_joint_position_controller:
+    type: effort_controllers/JointPositionController
+    joint: gripper_base_joint
+    pid: {p: 200.0, i: 0.0, d: 0.0}
+
+  gripper_l_joint_position_controller:
+    type: effort_controllers/JointPositionController
+    joint: gripper_l_joint
+    pid: {p: 200.0, i: 0.0, d: 0.0}
+
+  gripper_r_joint_position_controller:
+    type: effort_controllers/JointPositionController
+    joint: gripper_r_joint
+    pid: {p: 200.0, i: 0.0, d: 0.0}
+    

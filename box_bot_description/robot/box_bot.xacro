@@ -10,6 +10,7 @@
   <xacro:include filename="$(find box_bot_description)/robot/box_bot.gazebo" />
   <xacro:include filename="$(find box_bot_description)/robot/sensors.xacro" />
   <xacro:include filename="$(find box_bot_description)/robot/asus_xtion_pro.urdf.xacro" />
+  <xacro:include filename="$(find box_bot_description)/robot/gripper.xacro" />
 
 
   
@@ -48,5 +49,9 @@
   <xacro:sensor_orbbec_astra prefix="depth_sensor1" parent="chassis">
       <origin xyz="${(base_box_x/2.0) - (camera_box_x/2.0)} 0.0 ${(base_box_z/2.0) + (camera_box_z)}" rpy="0 0 0"/>
   </xacro:sensor_orbbec_astra> 
+
+
+  <xacro:gripper parent="chassis" origin_xyz="${(base_box_x / 2.0) + (gripper_base_x / 2.0)} 0 0"/>
+  
 
 </robot>
