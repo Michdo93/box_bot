@@ -3,7 +3,7 @@
 
     <!-- Wheels-->
     <xacro:macro  name="link_wheel" params="name r l incr">
-      <link name="${name}">
+      <link name="/$(arg robot_name)/${name}">
           <inertial>
             <mass value="0.2"/>
             <origin rpy="0 1.5707 1.5707" xyz="0 0 0"/>
@@ -27,8 +27,8 @@
   <xacro:macro  name="joint_wheel" params="name parent child origin_xyz">
     <joint name="${name}" type="continuous">
       <origin rpy="0 0 0" xyz="${origin_xyz}"/>
-      <child link="${child}"/>
-      <parent link="${parent}"/>
+      <child link="/$(arg robot_name)/${child}"/>
+      <parent link="/$(arg robot_name)/${parent}"/>
       <axis rpy="0 0 0" xyz="0 1 0"/>
       <limit effort="10000" velocity="1000"/>
       <joint_properties damping="1.0" friction="1.0"/>

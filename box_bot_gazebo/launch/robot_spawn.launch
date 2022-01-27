@@ -7,6 +7,7 @@
     <arg name="roll" default="0"/>
     <arg name="pitch" default="0"/>
     <arg name="yaw" default="1.57" />
+    <arg name="robot_name" default="boxbotX_Y" />
 
 	<include file="$(find box_bot_description)/launch/box_bot_spawn.launch">
 		<arg name="x" value="$(arg x)" />
@@ -15,6 +16,7 @@
         <arg name="roll" value="$(arg roll)"/>
         <arg name="pitch" value="$(arg pitch)"/>
         <arg name="yaw" value="$(arg yaw)" />
+        <arg name="robot_name" value="$(arg robot_name)" />
 		<arg name="model" value="$(find box_bot_description)/robot/box_bot.xacro"/>
 	</include>
 

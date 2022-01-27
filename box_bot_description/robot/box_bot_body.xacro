@@ -3,7 +3,7 @@
 
     <xacro:macro  name="box_bot_body" params="parent_name">
 
-      <link name="${parent_name}">
+      <link name="/$(arg robot_name)/${parent_name}">
         <!-- pose and inertial -->
         <pose>0 0 0 0 0 0</pose>
         <inertial>

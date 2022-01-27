@@ -4,7 +4,7 @@
     <!-- Caster Wheels-->
     <xacro:macro  name="caster_wheel" params="parent caster_wheel_name origin_xyz radius legth">
       <!-- CASTER FRONT-->
-      <link name="${caster_wheel_name}_yaw_link">
+      <link name="/$(arg robot_name)/${caster_wheel_name}_yaw_link">
         <inertial>
             <mass value="0.001"/>
             <origin rpy="0 1.5707 1.5707" xyz="0 0 0"/>
@@ -20,8 +20,8 @@
 
       <joint name="${caster_wheel_name}_yaw_joint" type="continuous">
         <origin rpy="0 0 0" xyz="${origin_xyz}" />
-        <parent link="${parent}" />
-        <child link="${caster_wheel_name}_yaw_link" />
+        <parent link="/$(arg robot_name)/${parent}" />
+        <child link="/$(arg robot_name)/${caster_wheel_name}_yaw_link" />
         <axis xyz="0 0 1" />
         <limit effort="1000.0" velocity="100.0" />
         <dynamics damping="0.0" friction="0.1"/>
@@ -39,7 +39,7 @@
     </transmission>
 
 
-    <link name="${caster_wheel_name}_roll_link">
+    <link name="/$(arg robot_name)/${caster_wheel_name}_roll_link">
         <inertial>
             <mass value="0.001"/>
             <origin rpy="0 1.5707 1.5707" xyz="0 0 0"/>
@@ -55,8 +55,8 @@
 
       <joint name="${caster_wheel_name}_roll_joint" type="continuous">
         <origin rpy="0 0 0" xyz="0 0 0" />
-        <parent link="${caster_wheel_name}_yaw_link" />
-        <child link="${caster_wheel_name}_roll_link" />
+        <parent link="/$(arg robot_name)/${caster_wheel_name}_yaw_link" />
+        <child link="/$(arg robot_name)/${caster_wheel_name}_roll_link" />
         <axis xyz="1 0 0" />
         <limit effort="1000.0" velocity="100.0" />
         <dynamics damping="0.0" friction="0.1"/>
@@ -74,7 +74,7 @@
     </transmission>
 
 
-      <link name="${caster_wheel_name}_pitch_link">
+      <link name="/$(arg robot_name)/${caster_wheel_name}_pitch_link">
         <inertial>
           <mass value="0.001"/>
           <origin rpy="0 1.5707 1.5707" xyz="0 0 0"/>
@@ -96,8 +96,8 @@
 
       <joint name="${caster_wheel_name}_pitch_joint" type="continuous">
         <origin rpy="0 0 0" xyz="0 0 0" />
-        <parent link="${caster_wheel_name}_roll_link" />
-        <child link="${caster_wheel_name}_pitch_link" />
+        <parent link="/$(arg robot_name)/${caster_wheel_name}_roll_link" />
+        <child link="/$(arg robot_name)/${caster_wheel_name}_pitch_link" />
         <axis xyz="0 1 0" />
         <limit effort="1000.0" velocity="100.0" />
         <dynamics damping="0.0" friction="0.1"/>
