@@ -88,7 +88,7 @@ class Service(Node):
 
         return True
 
-    def image_callback(self, data, debu=False):
+    def image_callback(self, data, debug=False):
         """
         Callback function.
         """
