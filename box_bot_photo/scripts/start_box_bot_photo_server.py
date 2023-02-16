@@ -58,7 +58,7 @@ class Service(Node):
         self.robot_name = self.get_parameter(
             'robot_name').get_parameter_value().string_value
 
-        self.get_logger().info("## Dock Charger Manager for robot_name ==="+str(self.robot_name))
+        self.get_logger().info("## Take Photo robot_name ==="+str(self.robot_name))
 
     def take_photo_clb(self, request, response):
 

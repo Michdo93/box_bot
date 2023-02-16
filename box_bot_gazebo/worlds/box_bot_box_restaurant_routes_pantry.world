@@ -32,6 +32,12 @@
 
 
     <include>
+      <uri>model://pickle_rick</uri>
+      <pose>-0.87 -0.48 0.0 0 0 0</pose>
+    </include>
+
+
+    <include>
       <uri>model://charging_station_1</uri>
       <pose>0.62173 -0.75 -0.06 0 0 -1.52</pose>
     </include>

@@ -36,4 +36,7 @@
             <arg name="yaw_spawn" value="0.0"/>
     </include>
 
+    <include file="$(find-pkg-share box_bot_photo)/launch/threebox_bot_photo_subscriber.launch.xml"/>
+
+
 </launch>

@@ -39,6 +39,7 @@ install(
 
 install(PROGRAMS
   scripts/start_box_bot_photo_server.py
+  scripts/start_box_bot_photo_subscriber.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
