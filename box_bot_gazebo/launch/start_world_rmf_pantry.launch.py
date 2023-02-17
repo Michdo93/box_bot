@@ -19,12 +19,7 @@ def generate_launch_description():
     description_package_name = "box_bot_description"
     install_dir = get_package_prefix(description_package_name)
 
-    # Add to the path the models for Ingestors and Digestors
-    extra_models_package = "my_barista_rmf_gazebo"
-    extra_models_package_path = get_package_share_directory(
-        extra_models_package)
-    extra_models_path = os.path.join(
-        extra_models_package_path, 'maps', 'passage', 'models')
+
 
     gazebo_models_path = os.path.join(pkg_box_bot_gazebo, 'models')
 
