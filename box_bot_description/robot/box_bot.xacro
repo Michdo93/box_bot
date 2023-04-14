@@ -1,8 +1,19 @@
 <?xml version="1.0" ?>
 <robot name="box_bot" xmlns:xacro="http://www.ros.org/wiki/xacro">
 
+
+  <xacro:arg name="box_bot_name" default="box_bot"/>
+  <xacro:property name="general_robot_name" value="$(arg box_bot_name)"/>
+
   <xacro:include filename="$(find box_bot_description)/robot/materials.xacro" />
-  <xacro:include filename="$(find box_bot_description)/robot/properties.xacro" />
+  <xacro:if value="${'cleaner' in general_robot_name}">
+    <xacro:include filename="$(find box_bot_description)/robot/properties_cleaner.xacro" />
+    <xacro:include filename="$(find box_bot_description)/robot/box_bot_cleaner_brush_control.xacro" />
+  </xacro:if>
+  <xacro:unless value="${'cleaner' in general_robot_name}">
+    <xacro:include filename="$(find box_bot_description)/robot/properties.xacro" />
+  </xacro:unless>
+  <xacro:include filename="$(find box_bot_description)/robot/properties_common.xacro" />
   <xacro:include filename="$(find box_bot_description)/robot/macros.xacro" />
   <xacro:include filename="$(find box_bot_description)/robot/wheels.xacro" />
   <xacro:include filename="$(find box_bot_description)/robot/caster_wheels.xacro" />  
@@ -12,8 +23,6 @@
   
   
 
-
-  <xacro:arg name="box_bot_name" default="box_bot"/>
 
   <xacro:box_bot_body robot_name="$(arg box_bot_name)"/>
   
@@ -30,6 +39,11 @@
    -->
   <xacro:camera_rgb robot_name="$(arg box_bot_name)" parent_name="$(arg box_bot_name)_chassis" origin_xyz="${base_box_x/ 1.9} 0.0 ${base_box_x / 2.0}" camera_ROLL="0.0" camera_PITCH="0.0" camera_YAW="0.0"/>
   
+  <xacro:if value="${'cleaner' in general_robot_name}">
+    <xacro:box_bot_cleaner_brush_control  robot_name="$(arg box_bot_name)" parent="$(arg box_bot_name)_chassis"/>
+  </xacro:if>
+  
+
 
 
 </robot>

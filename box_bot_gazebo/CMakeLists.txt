@@ -53,6 +53,8 @@ install(
 
 install(PROGRAMS
   scripts/move_laser.py
+  scripts/cleaning_client.py
+  scripts/cleaning_server.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
