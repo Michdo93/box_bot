@@ -1,17 +1,24 @@
 <?xml version="1.0" ?>
 <robot name="box_bot" xmlns:xacro="http://www.ros.org/wiki/xacro">
 
+    <xacro:arg name="box_bot_name" default="box_bot"/>
+  <xacro:property name="general_robot_name" value="$(arg box_bot_name)"/>
+
   <xacro:include filename="$(find box_bot_description)/robot/materials.xacro" />
-  <xacro:include filename="$(find box_bot_description)/robot/properties.xacro" />
+  <xacro:if value="${'cleaner' in general_robot_name}">
+    <xacro:include filename="$(find box_bot_description)/robot/properties_cleaner.xacro" />
+    <xacro:include filename="$(find box_bot_description)/robot/box_bot_cleaner_brush_control.xacro" />
+  </xacro:if>
+  <xacro:unless value="${'cleaner' in general_robot_name}">
+    <xacro:include filename="$(find box_bot_description)/robot/properties.xacro" />
+  </xacro:unless>
+  <xacro:include filename="$(find box_bot_description)/robot/properties_common.xacro" />
   <xacro:include filename="$(find box_bot_description)/robot/macros.xacro" />
   <xacro:include filename="$(find box_bot_description)/robot/wheels.xacro" />
   <xacro:include filename="$(find box_bot_description)/robot/caster_wheels.xacro" />  
   <xacro:include filename="$(find box_bot_description)/robot/box_bot_body.xacro" />
   <xacro:include filename="$(find box_bot_description)/robot/sensors.xacro" />
   <xacro:include filename="$(find box_bot_description)/robot/box_bot.gazebo" />
-  
-  
-  <xacro:arg name="box_bot_name" default="box_bot_1"/>
 
   <xacro:box_bot_body robot_name="$(arg box_bot_name)"/>
  

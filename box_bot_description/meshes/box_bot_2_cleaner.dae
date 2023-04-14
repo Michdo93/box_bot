@@ -13,14 +13,14 @@
   <library_effects>
     <effect id="cutecubeMat-effect">
       <profile_COMMON>
-        <newparam sid="lambert3_baseColor_cleaner_png-surface">
+        <newparam sid="lambert3_baseColor_cleaner_2_png-surface">
           <surface type="2D">
-            <init_from>lambert3_baseColor_cleaner_png</init_from>
+            <init_from>lambert3_baseColor_cleaner_2_png</init_from>
           </surface>
         </newparam>
-        <newparam sid="lambert3_baseColor_cleaner_png-sampler">
+        <newparam sid="lambert3_baseColor_cleaner_2_png-sampler">
           <sampler2D>
-            <source>lambert3_baseColor_cleaner_png-surface</source>
+            <source>lambert3_baseColor_cleaner_2_png-surface</source>
           </sampler2D>
         </newparam>
         <technique sid="common">
@@ -29,7 +29,7 @@
               <color sid="emission">0 0 0 1</color>
             </emission>
             <diffuse>
-              <texture texture="lambert3_baseColor_cleaner_png-sampler" texcoord="Cube_001-mesh-map-0"/>
+              <texture texture="lambert3_baseColor_cleaner_2_png-sampler" texcoord="Cube_001-mesh-map-0"/>
             </diffuse>
             <index_of_refraction>
               <float sid="ior">1.45</float>
@@ -40,8 +40,8 @@
     </effect>
   </library_effects>
   <library_images>
-    <image id="lambert3_baseColor_cleaner_png" name="lambert3_baseColor_cleaner_png">
-      <init_from>lambert3_baseColor_cleaner.png</init_from>
+    <image id="lambert3_baseColor_cleaner_2_png" name="lambert3_baseColor_cleaner_2_png">
+      <init_from>lambert3_baseColor_cleaner_2.png</init_from>
     </image>
   </library_images>
   <library_materials>
