@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <launch>
 
-    <include file="$(find-pkg-share box_bot_gazebo)/launch/start_world_simple_pantry.launch.py"/>
+        <include file="$(find-pkg-share box_bot_gazebo)/launch/start_world_simple_pantry.launch.py"/>
 
         <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
             <arg name="box_bot_name" value="box_bot_1_cleaner"/>
@@ -12,9 +12,18 @@
             <arg name="roll_spawn" value="0.0"/>
             <arg name="pitch_spawn" value="0.0"/>
             <arg name="yaw_spawn" value="0.0"/>
-    </include>
+        </include>
 
-    <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
+        <include file="$(find-pkg-share box_bot_gazebo)/launch/start_brush_control.launch.xml">
+            <arg name="box_bot_name" value="box_bot_1_cleaner"/>
+        </include>
+        <include file="$(find-pkg-share box_bot_gazebo)/launch/start_cleaning_server.launch.xml">
+            <arg name="box_bot_name" value="box_bot_1_cleaner"/>
+        </include>
+
+    
+
+        <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
             <arg name="box_bot_name" value="box_bot_1"/>
             <arg name="robot_file" value="box_bot.xacro"/>
             <arg name="x_spawn" value="0.5"/>
@@ -23,7 +32,7 @@
             <arg name="roll_spawn" value="0.0"/>
             <arg name="pitch_spawn" value="0.0"/>
             <arg name="yaw_spawn" value="0.0"/>
-    </include>
+        </include>
 
     <!-- <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
             <arg name="box_bot_name" value="box_bot_2"/>
