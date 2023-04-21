@@ -1,6 +1,6 @@
 <launch>
 
-    <arg name="robot_name" default="box_bot_1_cleaner"/>
+    <arg name="robot_name" default="cleaner_1"/>
 
     <node pkg="box_bot_gazebo" exec="cleaning_client.py" name="$(var robot_name)_cleaning_client_node">
         <param name="robot_name" value="$(var robot_name)"/>       

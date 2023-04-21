@@ -80,9 +80,9 @@
 
       <gazebo>
         <plugin filename="libgazebo_ros2_control.so" name="${robot_name}_gazebo_ros2_control">
-          <ros>
+          <!-- <ros>
             <namespace>${robot_name}</namespace>
-          </ros>
+          </ros> -->
           <parameters>$(find box_bot_description)/config/${robot_name}_controller_position_velocity.yaml</parameters>
           <robot_param_node>/${robot_name}_robot_state_publisher</robot_param_node>
         </plugin>

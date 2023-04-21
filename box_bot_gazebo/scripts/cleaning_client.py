@@ -16,7 +16,10 @@ class Service(Node):
         self.declare_parameter('robot_name', "box_bot_GENERIC") 
         self.getting_params()     
 
-        self.clean_server_name = self.robot_name + "/clean"
+        self.clean_server_name = "/"+self.robot_name + "/clean"
+
+        self.get_logger().error("Starting Clientto clean server="+str( self.clean_server_name))
+
         self.client = self.create_client(
             SetBool, self.clean_server_name)
         while not self.client.wait_for_service(timeout_sec=1.0):
@@ -60,7 +63,7 @@ def main(args=None):
     service = Service()
     service.set_clean_state(True)
     time.sleep(3)
-    service.set_clean_state(False)
+    # service.set_clean_state(False)
     rclpy.shutdown()
 
 
