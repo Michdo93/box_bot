@@ -90,6 +90,8 @@
 				<stop_radius>0.001</stop_radius>
                 <left_wheel_joint_name>${robot_name}_${name_left_wheel_link}_joint</left_wheel_joint_name>
                 <right_wheel_joint_name>${robot_name}_${name_right_wheel_link}_joint</right_wheel_joint_name>
+                <allowed_z_map_displacement>${allowed_displ_z_for_this_robot}</allowed_z_map_displacement>
+                
 			</plugin>
 		</gazebo>	
 

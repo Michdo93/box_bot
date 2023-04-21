@@ -8,6 +8,10 @@
     <xacro:property name="base_box_x" value="${base_box_factor * 0.1}"/>
     <xacro:property name="base_box_y" value="${base_box_factor * 0.1}"/>
     <xacro:property name="base_box_z" value="${base_box_factor * 0.1}"/>
+
+
+    <!-- RMF Params-->    
+    <xacro:property name="allowed_displ_z_for_this_robot" value="${base_box_factor * 0.1}"/>
 	
     <!-- Wheels -->
 	<xacro:property name="wheel_radius" value="${base_box_z / 4.0}"/>
