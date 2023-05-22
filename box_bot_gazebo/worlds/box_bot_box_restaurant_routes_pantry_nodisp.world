@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+
+<sdf version="1.6">
+  <world name="default">
+
+     <scene>
+      <ambient>0.8 0.8 0.8 1.0</ambient>
+      <background>0 0 0</background>
+      <grid>true</grid>
+    </scene>
+
+  <gui>
+      <camera name="gui_camera">
+        <pose>1.94823 -5.9477 2.87535 0 0.6 1.57</pose>
+      </camera>
+      <plugin name="toggle_charging" filename="libtoggle_charging.so" />
+    </gui>
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <include>
+      <uri>model://box_restaurant</uri>
+      <pose>5.305 -1.7952 -0.1 0 -0 0</pose>
+    </include>
+
+    <include>
+      <uri>model://pantry</uri>
+      <pose>5.305 -1.7952 -0.06 0 -0 0</pose>
+    </include>
+
+
+    <include>
+      <uri>model://pickle_rick</uri>
+      <pose>2.71415 -0.681397 -0.04198 0 -0 0</pose>
+    </include>
+
+
+    <include>
+      <uri>model://charging_station_1</uri>
+      <pose>4.84173 -0.990001 -0.06 0 0 -1.52</pose>
+    </include>
+
+        <include>
+      <uri>model://charging_station_2</uri>
+      <pose>5.2791 -0.990001 -0.06 0 0 -1.52</pose>
+    </include>
+
+
+    <include>
+      <uri>model://charging_station_3</uri>
+      <pose>5.704 -0.980001 -0.06 0 0 -1.52</pose>
+    </include>
+
+    <include>
+      <uri>model://rubish_table</uri>
+      <pose>1.5 -2.67 -0.04 0 0 0</pose>
+    </include>
+    
+
+    
+
+    <plugin name="gazebo_ros_state" filename="libgazebo_ros_state.so">
+      <ros>
+        <namespace>/gazebo</namespace>
+      </ros>
+      <update_rate>5.0</update_rate>
+    </plugin>
+
+  </world>
+</sdf>

@@ -6,6 +6,7 @@
   <xacro:property name="general_robot_name" value="$(arg box_bot_name)"/>
 
   <xacro:include filename="$(find box_bot_description)/robot/materials.xacro" />
+
   <xacro:if value="${'cleaner' in general_robot_name}">
     <xacro:include filename="$(find box_bot_description)/robot/properties_cleaner.xacro" />
     <xacro:include filename="$(find box_bot_description)/robot/box_bot_cleaner_brush_control.xacro" />
@@ -33,9 +34,9 @@
   <xacro:caster_wheel robot_name="$(arg box_bot_name)" parent="$(arg box_bot_name)_chassis" caster_wheel_name="back" origin_xyz="${(-1.0 *base_box_x / 2.0) + wheel_increment} 0 ${-1.0* base_box_x / 2.0}" radius="${wheel_increment}" legth="${dummy_length}"/>
     
   <xacro:box_bot_gazebo_systems robot_name="$(arg box_bot_name)"/>
-<!-- 
+  
   <xacro:laser_scan robot_name="$(arg box_bot_name)" parent_name="$(arg box_bot_name)_chassis" origin_xyz="0.0 0.0 ${base_box_x / 2.0}" sensor_YAW="0.0"/>
-  <xacro:point_cloud_sensor robot_name="$(arg box_bot_name)" parent_name="$(arg box_bot_name)_chassis" sensor_name="block_laser_scan" origin_xyz="${base_box_x/ 1.9} 0.0 0.0" sensor_YAW="0.0"/>
+  <!-- <xacro:point_cloud_sensor robot_name="$(arg box_bot_name)" parent_name="$(arg box_bot_name)_chassis" sensor_name="block_laser_scan" origin_xyz="${base_box_x/ 1.9} 0.0 0.0" sensor_YAW="0.0"/>
    -->
   <xacro:camera_rgb robot_name="$(arg box_bot_name)" parent_name="$(arg box_bot_name)_chassis" origin_xyz="${base_box_x/ 1.9} 0.0 ${base_box_x / 2.0}" camera_ROLL="0.0" camera_PITCH="0.0" camera_YAW="0.0"/>
   

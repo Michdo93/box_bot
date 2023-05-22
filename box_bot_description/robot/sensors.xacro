@@ -121,7 +121,7 @@
           <plugin name="laser" filename="libgazebo_ros_ray_sensor.so">
             <ros>
               <namespace>${robot_name}</namespace>
-              <remapping>~/out:=laser_scan</remapping>
+              <remapping>~/out:=scan</remapping>
             </ros>
             <frame_name>${robot_name}_laser_scan_frame</frame_name>
             <output_type>sensor_msgs/LaserScan</output_type>
