@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <launch>
 
+    <include file="$(find-pkg-share box_bot_gazebo)/launch/start_world_rmf_pantry_no_actors.launch.py"/>
+
     <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
             <arg name="box_bot_name" value="box_bot_1"/>
             <arg name="robot_file" value="box_bot_slotcar.xacro"/>
@@ -33,5 +35,8 @@
             <arg name="pitch_spawn" value="0.0"/>
             <arg name="yaw_spawn" value="0.0"/>
     </include>
+
+    <include file="$(find-pkg-share box_bot_photo)/launch/threebox_bot_photo_subscriber.launch.xml"/>
+
 
 </launch>
