@@ -13,14 +13,14 @@
   <library_effects>
     <effect id="Cleaner2-effect">
       <profile_COMMON>
-        <newparam sid="lambert3_baseColor_cleaner_2_png-surface">
+        <newparam sid="Cleaner2Texture-surface">
           <surface type="2D">
-            <init_from>lambert3_baseColor_cleaner_2_png</init_from>
+            <init_from>Cleaner2Texture</init_from>
           </surface>
         </newparam>
-        <newparam sid="lambert3_baseColor_cleaner_2_png-sampler">
+        <newparam sid="Cleaner2Texture-sampler">
           <sampler2D>
-            <source>lambert3_baseColor_cleaner_2_png-surface</source>
+            <source>Cleaner2Texture-surface</source>
           </sampler2D>
         </newparam>
         <technique sid="common">
@@ -29,7 +29,7 @@
               <color sid="emission">0 0 0 1</color>
             </emission>
             <diffuse>
-              <texture texture="lambert3_baseColor_cleaner_2_png-sampler" texcoord="Cleaner2Mesh-mesh-map-0"/>
+              <texture texture="Cleaner2Texture-sampler" texcoord="Cleaner2Mesh-mesh-map-0"/>
             </diffuse>
             <index_of_refraction>
               <float sid="ior">1.45</float>
@@ -40,7 +40,7 @@
     </effect>
   </library_effects>
   <library_images>
-    <image id="lambert3_baseColor_cleaner_2_png" name="lambert3_baseColor_cleaner_2_png">
+    <image id="Cleaner2Texture" name="Cleaner2Texture">
       <init_from>lambert3_baseColor_cleaner_2.png</init_from>
     </image>
   </library_images>
@@ -95,9 +95,9 @@
   </library_geometries>
   <library_visual_scenes>
     <visual_scene id="Scene" name="Scene">
-      <node id="Cube" name="Cube" type="NODE">
+      <node id="Cleaner2Cube" name="Cleaner2Cube" type="NODE">
         <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
-        <instance_geometry url="#Cleaner2Mesh-mesh" name="Cube">
+        <instance_geometry url="#Cleaner2Mesh-mesh" name="Cleaner2Cube">
           <bind_material>
             <technique_common>
               <instance_material symbol="Cleaner2-material" target="#Cleaner2-material">
