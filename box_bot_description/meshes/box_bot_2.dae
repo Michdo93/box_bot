@@ -13,14 +13,14 @@
   <library_effects>
     <effect id="BoxBot2-effect">
       <profile_COMMON>
-        <newparam sid="lambert3_baseColor_png_2-surface">
+        <newparam sid="BoxBot2Texture-surface">
           <surface type="2D">
-            <init_from>lambert3_baseColor_png_2</init_from>
+            <init_from>BoxBot2Texture</init_from>
           </surface>
         </newparam>
-        <newparam sid="lambert3_baseColor_png_2-sampler">
+        <newparam sid="BoxBot2Texture-sampler">
           <sampler2D>
-            <source>lambert3_baseColor_png_2-surface</source>
+            <source>BoxBot2Texture-surface</source>
           </sampler2D>
         </newparam>
         <technique sid="common">
@@ -29,7 +29,7 @@
               <color sid="emission">0 0 0 1</color>
             </emission>
             <diffuse>
-              <texture texture="lambert3_baseColor_png_2-sampler" texcoord="Cube-mesh-map-0"/>
+              <texture texture="BoxBot2Texture-sampler" texcoord="BoxBot2Cube-mesh-map-0"/>
             </diffuse>
             <index_of_refraction>
               <float sid="ior">1.45</float>
@@ -40,7 +40,7 @@
     </effect>
   </library_effects>
   <library_images>
-    <image id="lambert3_baseColor_png_2" name="lambert3_baseColor_png_2">
+    <image id="BoxBot2Texture" name="BoxBot2Texture">
       <init_from>lambert3_baseColor_2.png</init_from>
     </image>
   </library_images>
@@ -95,13 +95,13 @@
   </library_geometries>
   <library_visual_scenes>
     <visual_scene id="Scene" name="Scene">
-      <node id="Cube" name="Cube" type="NODE">
+      <node id="BoxBot2Cube" name="BoxBot2Cube" type="NODE">
         <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
-        <instance_geometry url="#BoxBot2Mesh-mesh" name="Cube">
+        <instance_geometry url="#BoxBot2Mesh-mesh" name="BoxBot2Cube">
           <bind_material>
             <technique_common>
               <instance_material symbol="BoxBot2-material" target="#BoxBot2-material">
-                <bind_vertex_input semantic="Cube-mesh-map-0" input_semantic="TEXCOORD" input_set="0"/>
+                <bind_vertex_input semantic="BoxBot2Cube-mesh-map-0" input_semantic="TEXCOORD" input_set="0"/>
               </instance_material>
             </technique_common>
           </bind_material>
