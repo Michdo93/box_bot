@@ -34,15 +34,19 @@ def generate_launch_description():
 
     # The slot car plugin is inside here
     plugin_pkg = "rmf_robot_sim_gz_classic_plugins"
-    plugin_dir = get_package_prefix(plugin_pkg)
+    try:
+        plugin_dir = get_package_prefix(plugin_pkg)
+    except:
+        plugin_dir = ""
+        print("No package found="+str(plugin_pkg))
 
     plugin_building_pkg = "rmf_building_sim_gz_classic_plugins"
-    plugin_building_dir = get_package_prefix(plugin_building_pkg)
+    try:
+        plugin_building_dir = get_package_prefix(plugin_building_pkg)
+    except:
+        plugin_building_dir = ""
+        print("No package found="+str(plugin_building_dir))
 
-    # Actor plugin
-    animated_actors_package = "animated_actors"
-    animated_actors_lib_path = get_package_prefix(
-        animated_actors_package)
 
     if 'GAZEBO_MODEL_PATH' in os.environ:
         os.environ['GAZEBO_MODEL_PATH'] = os.environ['GAZEBO_MODEL_PATH'] + ':' + install_dir + \
@@ -55,21 +59,19 @@ def generate_launch_description():
         os.environ['GAZEBO_PLUGIN_PATH'] = os.environ['GAZEBO_PLUGIN_PATH'] + ':' + install_dir + '/lib' + ':' + \
             gazebo_plugins_name_path_install_dir + '/lib' + ':' + \
             plugin_dir + '/lib' + '/rmf_robot_sim_gz_classic_plugins' + ':' + \
-            plugin_building_dir + '/lib' + '/rmf_building_sim_gz_classic_plugins' + \
-            ':' + animated_actors_lib_path + '/lib/' + animated_actors_package
+            plugin_building_dir + '/lib' + '/rmf_building_sim_gz_classic_plugins'
     else:
         os.environ['GAZEBO_PLUGIN_PATH'] = install_dir + '/lib' + ':' + gazebo_plugins_name_path_install_dir + \
             '/lib' + ':' + plugin_dir + '/lib' + '/rmf_robot_sim_gz_classic_plugins' + \
-            ':' + plugin_building_dir + '/lib' + '/rmf_building_sim_gz_classic_plugins' + \
-            ':' + animated_actors_lib_path + '/lib/' + animated_actors_package
+            ':' + plugin_building_dir + '/lib' + '/rmf_building_sim_gz_classic_plugins'
 
     print("GAZEBO MODELS PATH=="+str(os.environ["GAZEBO_MODEL_PATH"]))
     print("GAZEBO PLUGINS PATH=="+str(os.environ["GAZEBO_PLUGIN_PATH"]))
 
     # Gazebo launch
-    gazebo = IncludeLaunchDescription(
+    gzserver = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
-            os.path.join(pkg_gazebo_ros, 'launch', 'gazebo.launch.py'),
+            os.path.join(pkg_gazebo_ros, 'launch', 'gzserver.launch.py'),
         )
     )
 
@@ -83,5 +85,5 @@ def generate_launch_description():
             'verbose', default_value='true',
             description='Set "true" to increase messages written to the terminal.'
         ),
-        gazebo
+        gzserver
     ])

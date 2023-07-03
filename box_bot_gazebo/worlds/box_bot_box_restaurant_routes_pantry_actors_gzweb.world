@@ -70,5 +70,30 @@
       <update_rate>5.0</update_rate>
     </plugin>
 
+
+    <!-- Charging Stations -->
+    <include>
+      <uri>model://charging_station_1</uri>
+      <pose>0.62173 -0.75 -0.06 0 0 -1.52</pose>
+    </include>
+
+        <include>
+      <uri>model://charging_station_2</uri>
+      <pose>1.2191 -0.75 -0.06 0 0 -1.52</pose>
+    </include>
+
+
+    <include>
+      <uri>model://charging_station_3</uri>
+      <pose>1.824 -0.75 -0.06 0 0 -1.52</pose>
+    </include>
+
+
+    <rmf_charger_waypoints name="charger_waypoints">
+      <rmf_vertex name="box_bot_1_charging_station" x="0.62173" y="-0.75" level="L1" />
+      <rmf_vertex name="box_bot_2_charging_station" x="1.2191" y="-0.75" level="L1" />
+      <rmf_vertex name="box_bot_3_charging_station" x="1.824" y="-0.75" level="L1" />
+    </rmf_charger_waypoints>
+
   </world>
 </sdf>
