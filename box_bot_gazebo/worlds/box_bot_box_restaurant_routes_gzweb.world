@@ -80,11 +80,11 @@
     </include>
 
 
-    <rmf_charger_waypoints name="charger_waypoints">
+    <!-- <rmf_charger_waypoints name="charger_waypoints">
       <rmf_vertex name="box_bot_1_charging_station" x="0.62173" y="-0.75" level="L1" />
       <rmf_vertex name="box_bot_2_charging_station" x="1.2191" y="-0.75" level="L1" />
       <rmf_vertex name="box_bot_3_charging_station" x="1.824" y="-0.75" level="L1" />
-    </rmf_charger_waypoints>
+    </rmf_charger_waypoints> -->
 
   </world>
 </sdf>
