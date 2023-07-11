@@ -111,7 +111,7 @@
       <include>
         <uri>model://table_dispenser1</uri>
       </include>
-      <pose>-3.4145 -2.025 -0.08 0 0 0</pose>
+      <pose>-2.47 -2.025 -0.08 0 0 0</pose>
     </model>
 
   </world>
