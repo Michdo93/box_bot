@@ -95,7 +95,7 @@
       <include>
         <uri>model://cardboard_box</uri>
       </include>
-      <pose>-3.4145 -2.025 -0.0496 0 0 0</pose>
+      <pose>-3.4145 -2.025 -0.05 0 0 0</pose>
     </model>
 
     <model name="table_ingestor1">
@@ -103,7 +103,7 @@
       <include>
         <uri>model://table_ingestor1</uri>
       </include>
-      <pose>1.824 -0.75 -0.06 0 0 0</pose>
+      <pose>1.824 -1.53 -0.06 0 0 0</pose>
     </model>
 
     <model name="table_dispenser1">
