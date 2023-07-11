@@ -90,10 +90,10 @@
 
 
     <!-- Dispenser Ingestor systems -->
-    <model name="cardboard_box">
+    <model name="cardboard_box_small">
       <static>0</static>
       <include>
-        <uri>model://cardboard_box</uri>
+        <uri>model://cardboard_box_small</uri>
       </include>
       <pose>-3.4145 -2.025 -0.05 0 0 0</pose>
     </model>
