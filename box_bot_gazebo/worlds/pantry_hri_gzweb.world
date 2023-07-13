@@ -103,7 +103,7 @@
       <include>
         <uri>model://maxhuman_box</uri>
       </include>
-      <pose>-2.93 -2.025 -0.08 0 0 0</pose>
+      <pose>-2.93 -1.43 -0.08 0 0 0</pose>
     </model>
 
   </world>
