@@ -103,7 +103,7 @@
       <include>
         <uri>model://robotarm_post</uri>
       </include>
-      <pose>-2.93 -1.43 0.0 0 0 0</pose>
+      <pose>-2.68 -1.53 0.0 0 0 -1.57</pose>
     </model>
 
      <model name="table_ingestor1">
