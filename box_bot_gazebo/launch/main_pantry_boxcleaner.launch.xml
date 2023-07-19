@@ -4,7 +4,7 @@
         <include file="$(find-pkg-share box_bot_gazebo)/launch/start_world_simple_pantry.launch.py"/>
 
         <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
-            <arg name="box_bot_name" value="cleaner_1"/>
+            <arg name="box_bot_name" value="boxcleaner_1"/>
             <arg name="robot_file" value="box_bot.xacro"/>
             <arg name="x_spawn" value="-2.0"/>
             <arg name="y_spawn" value="-1.5"/>
@@ -16,7 +16,7 @@
 
 
         <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
-            <arg name="box_bot_name" value="cleaner_2"/>
+            <arg name="box_bot_name" value="boxcleaner_2"/>
             <arg name="robot_file" value="box_bot.xacro"/>
             <arg name="x_spawn" value="-2.0"/>
             <arg name="y_spawn" value="-3.5"/>
@@ -28,17 +28,17 @@
 
         <!-- TODO: This doenst work, because if we set namespace in control cmd_vel doesnt work-->
         <!-- <include file="$(find-pkg-share box_bot_gazebo)/launch/start_brush_control.launch.xml">
-            <arg name="box_bot_name" value="cleaner_1"/>
+            <arg name="box_bot_name" value="boxcleaner_1"/>
         </include>
         <include file="$(find-pkg-share box_bot_gazebo)/launch/start_cleaning_server.launch.xml">
-            <arg name="robot_name" value="cleaner_1"/>
+            <arg name="robot_name" value="boxcleaner_1"/>
         </include>
 
         <include file="$(find-pkg-share box_bot_gazebo)/launch/start_brush_control.launch.xml">
-            <arg name="box_bot_name" value="cleaner_2"/>
+            <arg name="box_bot_name" value="boxcleaner_2"/>
         </include>
         <include file="$(find-pkg-share box_bot_gazebo)/launch/start_cleaning_server.launch.xml">
-            <arg name="box_bot_name" value="cleaner_2"/>
+            <arg name="box_bot_name" value="boxcleaner_2"/>
         </include> -->
 
     

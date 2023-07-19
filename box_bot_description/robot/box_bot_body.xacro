@@ -9,10 +9,10 @@
       <link name="${robot_name}_chassis">
         <visual>
           <geometry>
-            <xacro:if value="${'cleaner' in robot_name}">
+            <xacro:if value="${'boxcleaner' in robot_name}">
               <mesh filename="package://box_bot_description/meshes/${robot_name}.dae" scale="${base_box_factor*0.1} ${base_box_factor*0.1} ${base_box_factor*0.1}"/>
             </xacro:if>
-            <xacro:unless value="${'cleaner' in robot_name}">
+            <xacro:unless value="${'boxcleaner' in robot_name}">
               <mesh filename="package://box_bot_description/meshes/${robot_name}.dae" scale="${base_box_factor*0.1} ${base_box_factor*0.1} ${base_box_factor*0.1}"/>
             </xacro:unless>
             

@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro">
 
-    <xacro:macro  name="box_bot_cleaner_brush_control" params="robot_name parent">
+    <xacro:macro  name="box_bot_boxcleaner_brush_control" params="robot_name parent">
 
       
       <link name="${robot_name}_brush_link">

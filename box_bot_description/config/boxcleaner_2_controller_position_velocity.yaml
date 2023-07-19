@@ -1,4 +1,4 @@
-cleaner_1:
+boxcleaner_2:
   controller_manager:
     ros__parameters:
       update_rate: 100  # Hz
@@ -12,7 +12,7 @@ cleaner_1:
   velocity_controller:
     ros__parameters:
       joints:
-        - cleaner_1_brush_model_link_joint
+        - boxcleaner_2_brush_model_link_joint
       interface_name: velocity
       command_interfaces:
         - velocity

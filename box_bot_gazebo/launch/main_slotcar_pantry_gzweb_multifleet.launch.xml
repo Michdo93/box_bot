@@ -38,10 +38,10 @@
 
         <include file="$(find-pkg-share box_bot_photo)/launch/threebox_bot_photo_subscriber.launch.xml"/>
 
-        <!-- Cleaners Spawn -->
+        <!-- boxcleaners Spawn -->
 
         <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
-                <arg name="box_bot_name" value="cleaner_1"/>
+                <arg name="box_bot_name" value="boxcleaner_1"/>
                 <arg name="robot_file" value="box_bot_slotcar.xacro"/>
                 <arg name="x_spawn" value="-2.0"/>
                 <arg name="y_spawn" value="-1.5"/>
@@ -52,7 +52,7 @@
         </include>
 
         <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
-                <arg name="box_bot_name" value="cleaner_2"/>
+                <arg name="box_bot_name" value="boxcleaner_2"/>
                 <arg name="robot_file" value="box_bot_slotcar.xacro"/>
                 <arg name="x_spawn" value="-2.0"/>
                 <arg name="y_spawn" value="-3.5"/>

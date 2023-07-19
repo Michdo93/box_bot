@@ -7,11 +7,11 @@
 
   <xacro:include filename="$(find box_bot_description)/robot/materials.xacro" />
   
-  <xacro:if value="${'cleaner' in general_robot_name}">
-    <xacro:include filename="$(find box_bot_description)/robot/properties_cleaner.xacro" />
-    <xacro:include filename="$(find box_bot_description)/robot/box_bot_cleaner_brush_control.xacro" />
+  <xacro:if value="${'boxcleaner' in general_robot_name}">
+    <xacro:include filename="$(find box_bot_description)/robot/properties_boxcleaner.xacro" />
+    <xacro:include filename="$(find box_bot_description)/robot/box_bot_boxcleaner_brush_control.xacro" />
   </xacro:if>
-  <xacro:unless value="${'cleaner' in general_robot_name}">
+  <xacro:unless value="${'boxcleaner' in general_robot_name}">
     <xacro:include filename="$(find box_bot_description)/robot/properties.xacro" />
   </xacro:unless>
 
@@ -41,8 +41,8 @@
    -->
   <xacro:camera_rgb robot_name="$(arg box_bot_name)" parent_name="$(arg box_bot_name)_chassis" origin_xyz="${base_box_x/ 1.9} 0.0 ${base_box_x / 2.0}" camera_ROLL="0.0" camera_PITCH="0.0" camera_YAW="0.0"/>
   
-<xacro:if value="${'cleaner' in general_robot_name}">
-    <xacro:box_bot_cleaner_brush_control  robot_name="$(arg box_bot_name)" parent="$(arg box_bot_name)_chassis"/>
+<xacro:if value="${'boxcleaner' in general_robot_name}">
+    <xacro:box_bot_boxcleaner_brush_control  robot_name="$(arg box_bot_name)" parent="$(arg box_bot_name)_chassis"/>
   </xacro:if>
 
 </robot>
