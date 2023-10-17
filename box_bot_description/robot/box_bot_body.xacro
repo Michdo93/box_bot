@@ -13,7 +13,7 @@
               <mesh filename="package://box_bot_description/meshes/${robot_name}.dae" scale="${base_box_factor*0.1} ${base_box_factor*0.1} ${base_box_factor*0.1}"/>
             </xacro:if>
             <xacro:unless value="${'boxcleaner' in robot_name}">
-              <mesh filename="package://box_bot_description/meshes/${robot_name}.dae" scale="${base_box_factor*0.1} ${base_box_factor*0.1} ${base_box_factor*0.1}"/>
+              <mesh filename="package://box_bot_description/meshes/redrobot.dae" scale="${base_box_factor*0.1} ${base_box_factor*0.1} ${base_box_factor*0.1}"/>
             </xacro:unless>
             
           </geometry>
