@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <launch>
 
-    <include file="$(find-pkg-share box_bot_gazebo)/launch/start_world.launch.py"/>
+    <include file="$(find-pkg-share box_bot_gazebo)/launch/start_world.launch.py">
+        <arg name="extra_gazebo_args" value="--verbose"/>
+    </include>
+
 
     <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
             <arg name="box_bot_name" value="box_bot_1"/>
@@ -14,7 +17,7 @@
             <arg name="yaw_spawn" value="0.0"/>
     </include>
 
-    <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
+    <!-- <include file="$(find-pkg-share box_bot_gazebo)/launch/spawn.launch.xml">
             <arg name="box_bot_name" value="box_bot_2"/>
             <arg name="robot_file" value="box_bot.xacro"/>
             <arg name="x_spawn" value="1.1"/>
@@ -34,6 +37,6 @@
             <arg name="roll_spawn" value="0.0"/>
             <arg name="pitch_spawn" value="0.0"/>
             <arg name="yaw_spawn" value="0.0"/>
-    </include>
+    </include> -->
 
 </launch>
